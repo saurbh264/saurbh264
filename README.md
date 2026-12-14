@@ -1,4 +1,4 @@
-<h1 align="center"> Hi there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> I'm <a href="[https://www.saurabh-sonkar-portfolio.vercel.app](https://saurabh-sonkar-portfolio.vercel.app/)">Saurabh Sonkar </a></h1>
+<h1 align="center"> Hi there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> I'm Saurabh Sonkar</h1>
 
 <p align="center">
   SDE1 @ Tonichi Insatsu, Tokyo &nbsp;|&nbsp; B.Tech, Data Science &amp; Engineering, IIT Mandi
@@ -11,7 +11,7 @@
 - Interested in the overlap of **full-stack development** and **applied ML / GenAI** — RAG pipelines, agentic systems, and occasionally adversarial ML.
 - Open to conversations around **AI/ML roles** if you're working on something interesting in the space.
 - Reach me at: <a href="mailto:saurabhsonkar625@gmail.com">saurabhsonkar625@gmail.com</a>
-- Portfolio: <a href="[https://www.saurabh-sonkar-portfolio.vercel.app](https://saurabh-sonkar-portfolio.vercel.app/)">Saurabh's Portfolio</a>
+- Portfolio: - Portfolio: [Saurabh's Portfolio](https://www.saurabh-sonkar-portfolio.vercel.app)
 
 <br />
 
